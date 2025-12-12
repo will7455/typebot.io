@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@types/jest": "29.4.0",
-    "tsup": "6.5.0",
+    "tsup": "8.3.5",
     "eslint": "8.32.0",
     "eslint-config-custom": "workspace:*",
     "jest": "29.4.1",
