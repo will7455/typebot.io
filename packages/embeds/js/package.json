@@ -16,7 +16,7 @@
     "@udecode/plate-common": "^21.1.5",
     "eventsource-parser": "^1.0.0",
     "solid-element": "1.7.1",
-    "solid-js": "1.7.8"
+    "solid-js": "1.9.4"
   },
   "devDependencies": {
     "@babel/preset-typescript": "7.22.5",
@@ -35,7 +35,7 @@
     "eslint-plugin-solid": "0.12.1",
     "postcss": "8.4.26",
     "react": "18.2.0",
-    "rollup": "3.26.2",
+    "rollup": "3.29.5",
     "rollup-plugin-postcss": "4.0.2",
     "rollup-plugin-typescript-paths": "1.4.0",
     "tailwindcss": "3.3.3",
