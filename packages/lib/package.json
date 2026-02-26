@@ -12,10 +12,10 @@
     "@typebot.io/schemas": "workspace:*",
     "@typebot.io/tsconfig": "workspace:*",
     "@types/nodemailer": "6.4.8",
-    "aws-sdk": "2.1415.0",
+    "aws-sdk": "2.1693.0",
     "dotenv": "16.3.1",
-    "next": "13.4.3",
-    "nodemailer": "6.9.3",
+    "next": "15.5.10",
+    "nodemailer": "7.0.11",
     "typescript": "5.1.6"
   },
   "peerDependencies": {
